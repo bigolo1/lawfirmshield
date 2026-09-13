@@ -18,6 +18,7 @@
 .header .nav{gap:clamp(14px,1.7vw,30px);font-size:13px}
 .header .brand{min-width:220px}
 .header .brand-mark{width:46px;height:52px;flex:0 0 46px;border:0;clip-path:none;background:url('/assets/shield-emblem.png') center/contain no-repeat;color:transparent;font-size:0;overflow:hidden}
+.footer-brand .brand-mark{width:46px;height:52px;flex:0 0 46px;border:0;clip-path:none;background:url('/assets/shield-emblem.png') center/contain no-repeat;color:transparent;font-size:0;overflow:hidden}
 .attorney-profile{display:grid;grid-template-columns:1fr 1.45fr;gap:6vw;margin-top:85px;padding:52px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .profile-column{display:grid;grid-template-columns:110px 1fr;gap:28px}
 .profile-heading span{display:block;color:var(--gold);font-size:9px;font-weight:700;letter-spacing:.18em;margin-bottom:4px}
@@ -35,5 +36,5 @@
   .metrics div{text-align:center;padding-left:0!important;padding-right:0!important}
   .metrics strong,.metrics span{display:block;text-align:center}
 }
-@media(max-width:500px){.header .brand-mark{width:40px;height:46px;flex-basis:40px}}
+@media(max-width:500px){.header .brand-mark,.footer-brand .brand-mark{width:40px;height:46px;flex-basis:40px}}
 @media(max-width:560px){.profile-column{grid-template-columns:1fr;gap:14px}.profile-heading h3{font-size:25px}.profile-column li{font-size:13px}}

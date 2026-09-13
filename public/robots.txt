@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://lawfirmshield.vercel.app/sitemap.xml
+Sitemap: https://shield-lawfirmd.vercel.app/sitemap.xml
