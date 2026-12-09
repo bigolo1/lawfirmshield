@@ -6,6 +6,9 @@
 .attorney-photo figcaption strong{font-family:'Noto Serif KR';font-size:19px}
 .attorney-photo figcaption span{color:var(--gold);font-size:11px}
 .contact-card .contact-email{font-family:'Noto Sans KR';font-size:clamp(17px,2vw,28px);word-break:break-all}
+.contact-card .contact-phone{display:block;font-family:'Noto Sans KR';font-size:clamp(17px,2vw,28px);word-break:keep-all;margin-top:6px}
+.header-cta span{display:block}
+.header-cta a{display:block;color:var(--gold);font-size:15px;font-weight:700;letter-spacing:.05em;line-height:1.45}
 .contact-card button.btn{border-radius:0}
 .consult-panel{width:min(680px,100%)}
 .consult-intro{color:var(--muted);font-size:14px;margin:-20px 0 30px}
