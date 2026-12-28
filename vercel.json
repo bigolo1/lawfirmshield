@@ -4,5 +4,32 @@
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
   "cleanUrls": true,
-  "trailingSlash": true
+  "trailingSlash": true,
+  "redirects": [
+    {
+      "source": "/civil/",
+      "destination": "/contact/?area=civil",
+      "permanent": true
+    },
+    {
+      "source": "/criminal/",
+      "destination": "/contact/?area=criminal",
+      "permanent": true
+    },
+    {
+      "source": "/school-violence/",
+      "destination": "/contact/?area=school-violence",
+      "permanent": true
+    },
+    {
+      "source": "/administrative/",
+      "destination": "/contact/?area=administrative",
+      "permanent": true
+    },
+    {
+      "source": "/legal-info/",
+      "destination": "/",
+      "permanent": true
+    }
+  ]
 }
