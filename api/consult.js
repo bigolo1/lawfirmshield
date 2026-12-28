@@ -19,7 +19,7 @@ module.exports = async (req,res) => {
   if(website || consent!=='on' || typeof area!=='string' || !Object.hasOwn(areas,area) ||
     ![client,phone,message].every(v=>typeof v==='string' && v.trim()) ||
     client.length>40 || /[\r\n]/.test(client) || message.length>3000 ||
-    !/^[0-9 -]{8,20}$/.test(phone) || !/^\d{8,12}$/.test(phone.replace(/[ -]/g,''))) return finish(400);
+    !/^[0-9 -]+$/.test(phone) || !/[0-9]/.test(phone)) return finish(400);
   const pass=process.env.NAVER_APP_PASSWORD?.replace(/\s/g,'');
   if(!pass) return finish(503);
   const ip=req.headers['x-real-ip']||req.socket.remoteAddress;
