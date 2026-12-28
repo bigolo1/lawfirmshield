@@ -9,7 +9,7 @@ form.addEventListener('submit',async event=>{
   event.preventDefault();
   if(button.disabled) return;
   const data=Object.fromEntries(new FormData(form));
-  if(!data.client.trim()||!data.message.trim()||!/^\d{8,12}$/.test(data.phone.replace(/[ -]/g,''))){
+  if(!data.client.trim()||!data.message.trim()||!/^[0-9 -]+$/.test(data.phone)||!/[0-9]/.test(data.phone)){
     statusBox.textContent='성함, 연락처와 상담 내용을 확인해 주세요.';
     return;
   }
